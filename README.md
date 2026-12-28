@@ -24,15 +24,15 @@ reconstructs the original message, and how additive white Gaussian noise
   `Pulse_Modulation.m`                        MATLAB simulation of PAM, PWM, and
                                               PPM, including AWGN channels,
                                               demodulation, and performance
-                                              measurements.
+                                              measurements
 
   `audio.aac`                                 Audio input used in the
                                               continuous-wave modulation
-                                              experiments.
+                                              experiments
 
-  `Intro_to_Comm_project_26.pdf`              Project assignment/specification.
+  `Intro_to_Comm_project_26.pdf`              Project assignment/specification
 
-  `Intro_to_Comm_MATLAB_Project_Report.pdf`   Project report.
+  `Intro_to_Comm_MATLAB_Project_Report.pdf`   Project report
   -------------------------------------------------------------------------------
 
 ## Implemented Topics
